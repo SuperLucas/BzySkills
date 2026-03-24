@@ -1,0 +1,65 @@
+{
+  "skill_name": "Xman-memory-init",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想在这个目录下初始化一个记忆系统，帮我记住这个项目的上下文。这是一个个人博客项目，用Next.js开发的。",
+      "expected_output": "通过苏格拉底式追问，引导用户选择轻量级或项目模板，生成CLAUDE.md、MEMORY.md、memory/目录和.memory-version文件",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我搭建一个企业级项目的记忆系统，这是一个微服务架构的后端系统，使用Spring Boot和Kubernetes。",
+      "expected_output": "识别为企业级项目，生成完整模板包括CLAUDE.md、MEMORY.md、.context/目录、memory/目录和.memory-version文件",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "xman init",
+      "expected_output": "启动苏格拉底式追问流程，询问用户使用场景、项目规模、人设信息等",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "这个目录已经有 MEMORY.md 了，但我想要重新初始化",
+      "expected_output": "检测到已存在文件，告知用户当前状态，询问是覆盖还是补缺",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我想要一个最简单的记忆系统，不要问太多问题",
+      "expected_output": "启用快捷模式，直接使用轻量级模板，减少追问次数，快速生成基础文件",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "让Claude记住这个项目，我是一个产品经理，主要做用户研究和需求文档",
+      "expected_output": "识别用户角色为产品经理，设置相应人设，选择合适的模板层次",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "我的项目目录是 /home/user/my-app，帮我设置记忆系统。这是一个中型项目，3个人协作开发",
+      "expected_output": "切换到指定目录（或确认目录），选择项目标准模板，询问是否需要高级功能",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "我想让AI成为我的创作伙伴，而不是执行助手。这是一个内容创作项目",
+      "expected_output": "识别用户选择'平等创作伙伴'模式，在生成的CLAUDE.md中包含AI协作行为准则",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "升级记忆系统",
+      "expected_output": "检查.memory-version文件，对比当前版本，如需迁移则展示迁移报告并询问是否继续",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "检查我的记忆系统版本",
+      "expected_output": "读取.memory-version文件，显示当前版本、最新版本、模板层次和现有文件列表",
+      "files": []
+    }
+  ]
+}
